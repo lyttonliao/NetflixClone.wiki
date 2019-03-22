@@ -18,7 +18,7 @@
 | :--- | :--- | :--- |
 | `id` | integer | not-null, primary_key |
 | `user_id` | integer | not-null, indexed, unique |
-| `username | |string | not-null |
+| `username` | string | not-null |
 
 * `user_id` references `users`
 
