@@ -5,7 +5,7 @@
 | `password_digest` | string | not-null |
 | `session_token` | string | not-null, indexed, unique |
 | `e-mail` | string | not-null, indexed, unique |
-| `profileIds | array | not-null, unique |
+| `profileIds` | array | not-null, unique |
 | `created at` | datetime | not-null |
 | `updated at` | datetime | not-null |
 
