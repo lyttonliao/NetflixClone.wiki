@@ -28,7 +28,7 @@
 | `id` | string | not-null, primary_key |
 | `title` | string | not-null, indexed |
 | `year` | integer | not-null |
-| `genre | string | not-null |
+| `genreIds` | array | not-null |
 | `description` | text | not-null |
 | `thumbnail` | string | not-null | 
 | `created at` | datetime | not-null |
