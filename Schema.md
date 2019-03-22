@@ -1,4 +1,4 @@
-## User
+## Users
 | column name | data type | details |
 | :--- | :--- | :--- |
 | `id` | string | not-null, primary_key |
@@ -8,47 +8,67 @@
 | `created at` | datetime | not-null |
 | `updated at` | datetime | not-null |
 
-* user `has many` lists
-* user `has many` list_movies `through` lists
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
-## Movie
+## Profiles
+| column name | data type | details |
+| :--- | :--- | :--- |
+| `id` | integer | not-null, primary_key |
+| `user_id` | integer | not-null, indexed, unique |
+| `username | |string | not-null |
+
+* `user_id` references `users`
+
+## Movies
 | column name | data type | details |
 | :--- | :--- | :--- |
 | `id` | string | not-null, primary_key |
-| `title` | string | not-null |
+| `title` | string | not-null, indexed |
 | `year` | integer | not-null |
+| `genre | string | not-null |
 | `description` | text | not-null |
-| `genre_id` | integer | non-null, indexed, foreign_key |
 | `thumbnail` | string | not-null | 
 | `created at` | datetime | not-null |
 | `updated at` | datetime | not-null |
 
-* movie `belongs to` genre
-* movie `has many` list_movies
+* index on `title`
 
-
-## Genre
+## Genres
 | column name | data type | details |
 | :--- | :--- | :--- |
-| `id` | string | not-null, primary_key |
+| `id` | integer | not-null, primary_key |
 | `type` | string | not-null, indexed, unique |
 | `created at` | datetime | not-null |
 | `updated at` | datetime | not-null |
 
-* genre `has many` movies
+* index on `type, unique: true`
 
-## List
+## Movie_Genres
+| column name | data type | details |
+| :--- | :--- | :--- |
+| `id` | integer | not-null, primary_key |
+| `movie_id` | integer | not-null, foreign_key, indexed |
+| `genre_id` | integer | not-null, foreign_key, indexed |
+
+* `genre_id` references `genres`
+* `movie_id` references `movies`
+* `index` on `genre_id, unique: true`
+* `index` on `movie_id, unique: true`
+
+## Lists
 | column name | data type | details |
 | :--- | :--- | :--- |
 | `id` | string | not-null, primary_key |
 | `list_name` | string | not-null, unique |
-| `user_id` | integer | not-null, indexed, foreign_key |
+| `profile_id` | integer | not-null, indexed, foreign_key, unique |
 | `created at` | datetime | not-null |
 | `updated at` | datetime | not-null |
 
-* list `belongs to` user
+* `profile_id` references `profiles`
+* index on `profile_id, unique: true`
 
-## List_Movie
+## List_Movies
 | column name | data type | details |
 | :--- | :--- | :--- |
 | `id` | string | not-null, primary_key |
@@ -57,5 +77,5 @@
 | `created at` | datetime | not-null |
 | `updated at` | datetime | not-null |
 
-* list_movie `belongs to` list
-* list_movie `belongs to` movie
+* `list_id` references `lists`
+* `movie_id` references `movies`
