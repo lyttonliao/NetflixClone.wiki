@@ -12,7 +12,7 @@ Root
 ## Routes
 * `/`
 * `signup`
-** SessionForm
+    * SessionForm
 * `login`
 ** SessionForm
 * `/movies` - MoviesIndex
