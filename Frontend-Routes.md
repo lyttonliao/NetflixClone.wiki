@@ -14,10 +14,10 @@ Root
 * `signup`
     * SessionForm
 * `login`
-** SessionForm
+    * SessionForm
 * `/movies` - MoviesIndex
-** `/:id` - MoviesShow
+    * `/:id` - MoviesShow
 * `/lists/:id` - ListsShow
 * `/profiles` - ProfilesIndex
-** `/:id` - Specific Profile
-** `/:id` - Edit Profile
+    * `/:id` - Specific Profile
+    * `/:id` - Edit Profile
