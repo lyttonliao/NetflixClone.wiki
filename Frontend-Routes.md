@@ -5,9 +5,9 @@ Frontend Routes
 ## Components
 Root
 * App
-** NavBar
-** Main Components
-** Footer
+    * NavBar
+ * Main Components
+ * Footer
 
 ## Routes
 * `/`
