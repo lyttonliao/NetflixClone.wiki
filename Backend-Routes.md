@@ -17,9 +17,7 @@
 * `GET /api/movies/:id` - show
 
 ### Lists
+* `POST /api/lists` - create
 * `GET /api/lists/:id` - show
-
-### Profiles
-* `GET /api/profiles` - index
-* `GET /api/profiles/:id` - show
-* `PATCH /api/profiles/:id` - update
+* `UPDATE /api/lists/:id` - update
+* `DELETE /apio/lists:id` - delete
