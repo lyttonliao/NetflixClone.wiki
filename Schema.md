@@ -27,7 +27,6 @@
 | `title` | string | not-null, indexed |
 | `year` | integer | not-null |
 | `description` | text | not-null |
-| `thumbnail` | string | not-null | 
 | `created at` | datetime | not-null |
 | `updated at` | datetime | not-null |
 
@@ -60,11 +59,11 @@
 | :--- | :--- | :--- |
 | `id` | string | not-null, primary_key |
 | `list_name` | string | not-null, unique |
-| `profile_id` | integer | not-null, indexed, foreign_key, unique |
+| `user_id` | integer | not-null, indexed, foreign_key, unique |
 | `created at` | datetime | not-null |
 | `updated at` | datetime | not-null |
 
-* `profile_id` references `profiles`
+* `user_id` references `user`
 * index on `profile_id, unique: true`
 
 ## List_Movies
