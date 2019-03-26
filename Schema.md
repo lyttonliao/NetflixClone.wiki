@@ -5,13 +5,11 @@
 | `password_digest` | string | not-null |
 | `session_token` | string | not-null, indexed, unique |
 | `e-mail` | string | not-null, indexed, unique |
-| `profileIds` | array | not-null, unique |
 | `created at` | datetime | not-null |
 | `updated at` | datetime | not-null |
 
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-* `profileIds, unique: true`
 
 ## Profiles (Bonus)
 | column name | data type | details |
