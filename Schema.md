@@ -13,7 +13,7 @@
 * index on `session_token, unique: true`
 * `profileIds, unique: true`
 
-## Profiles
+## Profiles (Bonus)
 | column name | data type | details |
 | :--- | :--- | :--- |
 | `id` | integer | not-null, primary_key |
@@ -28,7 +28,6 @@
 | `id` | string | not-null, primary_key |
 | `title` | string | not-null, indexed |
 | `year` | integer | not-null |
-| `genreIds` | array | not-null |
 | `description` | text | not-null |
 | `thumbnail` | string | not-null | 
 | `created at` | datetime | not-null |
