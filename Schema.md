@@ -5,6 +5,7 @@
 | `password_digest` | string | not-null |
 | `session_token` | string | not-null, indexed, unique |
 | `e-mail` | string | not-null, indexed, unique |
+
 | `created at` | datetime | not-null |
 | `updated at` | datetime | not-null |
 
