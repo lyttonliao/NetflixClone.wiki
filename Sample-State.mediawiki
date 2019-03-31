@@ -39,17 +39,13 @@
         id: 1,
         title: "Up",
         year: 2012,
-        genreIds: [2, 3]
         description: "A kid playing around with grown ups",
-        thumbnail: "some url"
       },
       2: {
         id: 2,
         title: "Starwars, Return of the Jedis",
         year: 1983,
-        genreIds: [1]
         description: "Luke returns to defeat Darth Vader",
-        thumbnail: "some url"
       },
     }
     genres: {
