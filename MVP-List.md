@@ -9,7 +9,8 @@
 * Unfinished videos will also have its own queue
 
 ## 3. Genres (March 31st, 2019 - 2 Days)
-* Will include the top 10 most commonly viewed genres
+* Will include the 5 genres
+* Movies under the genre will be displayed in a slide bar
 
 ## 4. Search (April 2nd, 2019 - 2 Days)
 * The user will be able to search for any program within the application's library
